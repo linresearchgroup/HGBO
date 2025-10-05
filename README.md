@@ -160,10 +160,7 @@ The Main Loop.ipynb implements the Human-Guided Bayesian Optimization system:
 
 ### Target Variables
 - PFAS Content: Primary target representing PFAS concentration (for GP model)
-- F ion Content: Secondary target for fluoride ion concentration (for GP model)  
 - Treatment Efficiency: PFAS removal efficiency percentage (for MBNN model)
-
-## Customization Options
 
 ### Gaussian Process Kernels
 The GP model supports various kernel modifications including length scale adjustments, boundary constraints, and smoothness parameters.
