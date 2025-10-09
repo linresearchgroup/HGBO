@@ -4,8 +4,6 @@ XGBoost Regression Constraint Model for PFAS Resistance Prediction
 
 This module implements an XGBoost regression model as a constraint model
 for predicting initial resistance values in PFAS soil treatment systems.
-
-Date: 2024
 """
 
 import pandas as pd
